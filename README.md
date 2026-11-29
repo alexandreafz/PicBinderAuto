@@ -30,9 +30,15 @@ O APK pronto fica em **Releases**. Instruções detalhadas estão no README de c
 > muitas páginas em celulares com pouca RAM, o Android pode fechar o scanner e as páginas
 > se perdem. Digitalize documentos longos em partes.
 
+### ☕ Apoie o projeto
+
+Se o PicBinder Auto te ajudou, considere me pagar um café:
+
+<a href="https://buymeacoffee.com/alexandreafz"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Me pague um café" height="60" width="217"></a>
+
 **Autor:** Alexandre Ferreira — [github.com/alexandreafz](https://github.com/alexandreafz) ·
 <picbinder.app@gmail.com>
-**Apoie com um café:** [buymeacoffee.com/alexandreafz](https://buymeacoffee.com/alexandreafz) ☕
+
 **Licença:** [MIT](LICENSE). Não é afiliado nem endossado pelo Google. Android e Google Play
 são marcas do Google LLC.
 
@@ -64,9 +70,15 @@ The ready-to-install APK is in **Releases**. Detailed instructions are in each f
 > phones with little RAM, Android may close the scanner and the pages are lost. Scan long
 > documents in parts.
 
+### ☕ Support the project
+
+If PicBinder Auto helped you, consider buying me a coffee:
+
+<a href="https://buymeacoffee.com/alexandreafz"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="60" width="217"></a>
+
 **Author:** Alexandre Ferreira — [github.com/alexandreafz](https://github.com/alexandreafz) ·
 <picbinder.app@gmail.com>
-**Buy me a coffee:** [buymeacoffee.com/alexandreafz](https://buymeacoffee.com/alexandreafz) ☕
+
 **License:** [MIT](LICENSE). Not affiliated with or endorsed by Google. Android and Google Play
 are trademarks of Google LLC.
 
