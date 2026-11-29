@@ -30,6 +30,21 @@ O APK pronto fica em **Releases**. Instruções detalhadas estão no README de c
 > muitas páginas em celulares com pouca RAM, o Android pode fechar o scanner e as páginas
 > se perdem. Digitalize documentos longos em partes.
 
+### Suporte improvisado
+
+Não precisa de suporte especial. Na foto abaixo, o celular fica na beirada de uma prateleira,
+com a câmera para baixo e um pedaço para fora, e o documento fica numa pilha de livros logo
+abaixo. Com o PicBinder Auto rodando, é só virar a página a cada foto.
+
+<p align="center"><img src="docs/suporte-improvisado.jpg" alt="Celular apoiado na beirada de uma prateleira, câmera para baixo, fotografando um documento sobre uma pilha de livros" width="420"></p>
+
+Dicas:
+
+- Ajuste a altura da pilha para a folha inteira caber no enquadramento.
+- Use luz difusa e evite que a sombra do celular caia sobre a página.
+- Se o celular escorregar, prenda-o com um livro pesado por cima ou fita adesiva.
+- Ajuste os segundos de espera entre páginas (padrão: 8 s) ao tempo que você leva para trocar a folha.
+
 ### ☕ Apoie o projeto
 
 Se o PicBinder Auto te ajudou, considere me pagar um café:
@@ -69,6 +84,21 @@ The ready-to-install APK is in **Releases**. Detailed instructions are in each f
 > **Memory:** Google’s scanner keeps every page in RAM until the end. With many pages on
 > phones with little RAM, Android may close the scanner and the pages are lost. Scan long
 > documents in parts.
+
+### Makeshift stand
+
+You don’t need a special stand. In the photo below, the phone rests on the edge of a shelf,
+camera facing down and sticking out a little, and the document sits on a stack of books right
+underneath. With PicBinder Auto running, you just turn the page after each shot.
+
+<p align="center"><img src="docs/suporte-improvisado.jpg" alt="Phone resting on the edge of a shelf, camera facing down, photographing a document on a stack of books" width="420"></p>
+
+Tips:
+
+- Adjust the height of the stack so the whole sheet fits in the frame.
+- Use diffuse light and keep the phone’s shadow off the page.
+- If the phone slips, hold it in place with a heavy book on top or some tape.
+- Set the seconds to wait between pages (default: 8 s) to how long it takes you to change the sheet.
 
 ### ☕ Support the project
 
