@@ -1,4 +1,4 @@
-# Digitalizar Auto
+# PicBinder Auto
 
 🇧🇷 [Português](#português) · 🇺🇸 [English](#english)
 
@@ -14,8 +14,8 @@ aparece, até o número de páginas escolhido.
 
 | Pasta | O que é | Para quem |
 |---|---|---|
-| [`android/`](android/) | App Android **Digitalizar Auto** (serviço de acessibilidade) | Quem quer tudo no celular |
-| [`script/`](script/) | Script Python **digitalizar.py**, pelo `adb` | Quem prefere controlar pelo computador |
+| [`android/`](android/) | App Android **PicBinder Auto** (serviço de acessibilidade) | Quem quer tudo no celular |
+| [`script/`](script/) | Script Python **picbinder_auto.py**, pelo `adb` | Quem prefere controlar pelo computador |
 
 O APK pronto fica em **Releases**.
 
@@ -41,8 +41,8 @@ page count.
 
 | Folder | What it is | For whom |
 |---|---|---|
-| [`android/`](android/) | Android app **Digitalizar Auto** (accessibility service) | Everything on the phone |
-| [`script/`](script/) | Python script **digitalizar.py**, over `adb` | Control from a computer |
+| [`android/`](android/) | Android app **PicBinder Auto** (accessibility service) | Everything on the phone |
+| [`script/`](script/) | Python script **picbinder_auto.py**, over `adb` | Control from a computer |
 
 The ready-to-install APK is in **Releases**.
 

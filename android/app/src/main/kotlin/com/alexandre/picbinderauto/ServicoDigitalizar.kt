@@ -1,4 +1,4 @@
-package com.alexandre.digitalizarauto
+package com.alexandre.picbinderauto
 
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.GestureDescription
@@ -62,7 +62,7 @@ class ServicoDigitalizar : AccessibilityService() {
         Config.ligar(this, false)
         pedidoEm = -1
         if (Config.avancar(this)) achar(raiz, avancar)?.let { tocar(it) }
-        Toast.makeText(this, "Digitalizar Auto: $msg", Toast.LENGTH_LONG).show()
+        Toast.makeText(this, "PicBinder Auto: $msg", Toast.LENGTH_LONG).show()
     }
 
     private fun totalDePaginas(raiz: AccessibilityNodeInfo): Int? {

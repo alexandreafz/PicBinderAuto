@@ -1,4 +1,4 @@
-# digitalizar.py
+# picbinder_auto.py
 
 🇧🇷 [Português](#português) · 🇺🇸 [English](#english)
 
@@ -18,10 +18,10 @@ idioma do computador (português ou inglês).
 
 ### Uso
 ```
-python3 digitalizar.py 30                 # até 30 páginas
-python3 digitalizar.py 30 --intervalo 8   # espera 8 s antes de cada nova página
-python3 digitalizar.py 30 --avancar       # no fim toca em "Avançar" (salva o PDF)
-python3 digitalizar.py 10 --serial ABC123 # se houver mais de um aparelho
+python3 picbinder_auto.py 30                 # até 30 páginas
+python3 picbinder_auto.py 30 --intervalo 8   # espera 8 s antes de cada nova página
+python3 picbinder_auto.py 30 --avancar       # no fim toca em "Avançar" (salva o PDF)
+python3 picbinder_auto.py 10 --serial ABC123 # se houver mais de um aparelho
 ```
 Para sozinho no número de páginas, quando o scanner não deixa adicionar mais, se nada mudar
 em 90 s, ou com **Ctrl+C**. Reconhece a tela do scanner em português, inglês, espanhol,
@@ -46,10 +46,10 @@ Portuguese).
 
 ### Usage
 ```
-python3 digitalizar.py 30             # up to 30 pages
-python3 digitalizar.py 30 --delay 8   # wait 8 s before each new page
-python3 digitalizar.py 30 --next      # tap "Next" at the end (saves the PDF)
-python3 digitalizar.py 10 --serial ABC123  # if there is more than one device
+python3 picbinder_auto.py 30             # up to 30 pages
+python3 picbinder_auto.py 30 --delay 8   # wait 8 s before each new page
+python3 picbinder_auto.py 30 --next      # tap "Next" at the end (saves the PDF)
+python3 picbinder_auto.py 10 --serial ABC123  # if there is more than one device
 ```
 It stops at the page count, when the scanner won’t add more pages, if nothing changes for
 90 s, or with **Ctrl+C**. It recognizes the scanner screen in English, Portuguese, Spanish,

@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.alexandre.digitalizarauto"
+    namespace = "com.alexandre.picbinderauto"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.alexandre.digitalizarauto"
+        applicationId = "com.alexandre.picbinderauto"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.0.3"
+        versionCode = 5
+        versionName = "1.1.0"
     }
 
     buildTypes {

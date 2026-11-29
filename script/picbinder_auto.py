@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Licença / License: MIT (veja / see LICENSE). Copyright (c) 2026 Alexandre Ferreira.
 # Autor / Author: Alexandre Ferreira — https://github.com/alexandreafz
-"""digitalizar.py — Digitalizar Auto (script)
+"""picbinder_auto.py — PicBinder Auto (script)
 
 PT: Com o scanner de documentos do Google aberto no celular (por exemplo, um botão no
     modo Scanner do PicBinder), toca em "Adicionar página" sempre que a tela de revisão
@@ -10,10 +10,10 @@ EN: With Google's document scanner open on the phone (for example, a Scanner-mod
     in PicBinder), taps "Add page" every time the review screen shows up, up to the
     requested page count, over adb.
 
-    python3 digitalizar.py 30                 # até 30 páginas / up to 30 pages
-    python3 digitalizar.py 30 --intervalo 8   # 8 s para trocar a folha / 8 s to change the sheet
-    python3 digitalizar.py 30 --avancar       # toca em "Avançar" no fim / tap "Next" at the end
-    python3 digitalizar.py 10 --serial ABC123 # se houver mais de um aparelho / if several devices
+    python3 picbinder_auto.py 30                 # até 30 páginas / up to 30 pages
+    python3 picbinder_auto.py 30 --intervalo 8   # 8 s para trocar a folha / 8 s to change the sheet
+    python3 picbinder_auto.py 30 --avancar       # toca em "Avançar" no fim / tap "Next" at the end
+    python3 picbinder_auto.py 10 --serial ABC123 # se houver mais de um aparelho / if several devices
 
 O idioma das mensagens segue o do computador (LANG). / Messages follow the computer's language (LANG).
 """

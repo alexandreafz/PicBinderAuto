@@ -1,4 +1,4 @@
-package com.alexandre.digitalizarauto
+package com.alexandre.picbinderauto
 
 import android.app.Activity
 import android.app.AlertDialog
@@ -98,7 +98,7 @@ class AjustesActivity : Activity() {
 
     private fun email() {
         val i = Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:$EMAIL"))
-            .putExtra(Intent.EXTRA_SUBJECT, "Digitalizar Auto ${versao()}")
+            .putExtra(Intent.EXTRA_SUBJECT, "PicBinder Auto ${versao()}")
         try {
             startActivity(i)
         } catch (_: Exception) {
@@ -108,7 +108,7 @@ class AjustesActivity : Activity() {
 
     private fun sobre() {
         AlertDialog.Builder(this)
-            .setTitle("Digitalizar Auto ${versao()}")
+            .setTitle("PicBinder Auto ${versao()}")
             .setMessage(getString(R.string.sobre_texto, AUTOR))
             .setPositiveButton(android.R.string.ok, null)
             .show()

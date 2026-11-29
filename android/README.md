@@ -1,4 +1,4 @@
-# Digitalizar Auto — app Android / Android app
+# PicBinder Auto — app Android / Android app
 
 🇧🇷 [Português](#português) · 🇺🇸 [English](#english)
 
@@ -11,8 +11,8 @@ App Android que toca sozinho em **“Adicionar página”** no scanner de docume
 páginas seguidas sem tocar na tela. A interface segue o idioma do celular (português ou inglês).
 
 ### Como usar
-1. Instale o APK (Releases) e abra o **Digitalizar Auto**.
-2. Toque em **“1. Ligar o serviço de acessibilidade”** e ligue *Digitalizar Auto* em
+1. Instale o APK (Releases) e abra o **PicBinder Auto**.
+2. Toque em **“1. Ligar o serviço de acessibilidade”** e ligue *PicBinder Auto* em
    Acessibilidade → Apps instalados (o Android pede confirmação).
 3. Escolha quantas páginas, os segundos de espera entre elas (tempo para trocar a folha) e se
    quer tocar em **“Avançar”** no fim; toque em **“2. Iniciar”**.
@@ -44,8 +44,8 @@ Document Scanner, used by PicBinder and other apps), to scan many pages in a row
 touching the screen. The interface follows the phone’s language (English or Portuguese).
 
 ### How to use
-1. Install the APK (Releases) and open **Digitalizar Auto**.
-2. Tap **“1. Turn on the accessibility service”** and enable *Digitalizar Auto* under
+1. Install the APK (Releases) and open **PicBinder Auto**.
+2. Tap **“1. Turn on the accessibility service”** and enable *PicBinder Auto* under
    Accessibility → Installed apps (Android asks you to confirm).
 3. Choose the number of pages, the seconds to wait between them (time to change the sheet)
    and whether to tap **“Next”** at the end; tap **“2. Start”**.

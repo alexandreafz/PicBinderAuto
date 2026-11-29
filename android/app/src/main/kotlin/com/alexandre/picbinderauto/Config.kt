@@ -1,8 +1,8 @@
-package com.alexandre.digitalizarauto
+package com.alexandre.picbinderauto
 
 import android.content.Context
 
-/** Ajustes do Digitalizar Auto (guardados no celular). */
+/** Ajustes do PicBinder Auto (guardados no celular). */
 object Config {
     private fun p(ctx: Context) = ctx.getSharedPreferences("config", Context.MODE_PRIVATE)
 

@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Digitalizar Auto</string>
-    <string name="descricao_servico">Automatically taps “Add page” in Google’s document scanner (used by PicBinder), up to the number of pages you choose. It only acts on the scanner screen and only after you start it in the Digitalizar Auto app.</string>
+    <string name="app_name">PicBinder Auto</string>
+    <string name="descricao_servico">Automatically taps “Add page” in Google’s document scanner (used by PicBinder), up to the number of pages you choose. It only acts on the scanner screen and only after you start it in the PicBinder Auto app.</string>
 
     <string name="intro">Automatically taps “Add page” in the document scanner. Keep the phone still on a stand, with the scanner’s “Auto capture” on, and change the sheet during the delay.</string>
     <string name="paginas_rotulo">Total pages (PicBinder allows up to 30, or 100 in Settings → PDF)</string>
     <string name="intervalo_rotulo">Seconds to wait before each new page</string>
     <string name="avancar_rotulo">Tap “Next” at the end (saves the PDF)</string>
     <string name="ligar_servico">1. Turn on the accessibility service</string>
-    <string name="ligar_servico_dica">Find “Digitalizar Auto” under Installed apps and turn it on.</string>
+    <string name="ligar_servico_dica">Find “PicBinder Auto” under Installed apps and turn it on.</string>
     <string name="iniciar">2. Start</string>
     <string name="parar">Stop</string>
-    <string name="instrucoes">After tapping “Start”, open the scanner (in PicBinder, a button in Scanner mode). Digitalizar Auto stops by itself at the page count, when the scanner won’t add more pages, or when you tap “Stop” here.</string>
+    <string name="instrucoes">After tapping “Start”, open the scanner (in PicBinder, a button in Scanner mode). PicBinder Auto stops by itself at the page count, when the scanner won’t add more pages, or when you tap “Stop” here.</string>
     <string name="primeiro_servico">First turn on the accessibility service (step 1).</string>
     <string name="ligado_toast">Started: now open the scanner.</string>
     <string name="servico_ligado">Accessibility service: on ✔</string>
@@ -24,7 +24,7 @@
 
     <string name="ajustes">Settings</string>
     <string name="secao_sobre">About</string>
-    <string name="sobre_titulo">About Digitalizar Auto</string>
+    <string name="sobre_titulo">About PicBinder Auto</string>
     <string name="sobre_desc">What it does and what the accessibility service reads</string>
     <string name="licenca_titulo">License</string>
     <string name="licenca_desc">MIT — free and open source</string>
