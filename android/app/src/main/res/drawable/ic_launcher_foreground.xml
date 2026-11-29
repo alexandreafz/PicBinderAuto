@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Silhueta do ícone do PicBinder (câmera com a aba de pasta), tirada de
+     PicBinder/assets/icons/fonte/mono.svg (viewBox 432), em cinza sobre fundo
+     claro, no estilo dos ícones simples do Android. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="432" android:viewportHeight="432">
+    <group android:pivotX="216" android:pivotY="222" android:scaleX="0.9" android:scaleY="0.9"
+        android:translateY="-6">
+        <!-- Aba da pasta -->
+        <path android:fillColor="@color/icone_desenho"
+            android:pathData="M96,150 A26,26 0 0 1 122,124 H180 A20,20 0 0 1 196,132 L212,154 H96 Z" />
+        <!-- Corpo com a lente vazada (anel) e o ponto do flash vazado -->
+        <path android:fillColor="@color/icone_desenho" android:fillType="evenOdd"
+            android:pathData="M122,148 H310 A26,26 0 0 1 336,174 V294 A26,26 0 0 1 310,320 H122 A26,26 0 0 1 96,294 V174 A26,26 0 0 1 122,148 Z
+            M216,178 A58,58 0 1 0 216,294 A58,58 0 1 0 216,178 Z
+            M216,196 A40,40 0 1 0 216,276 A40,40 0 1 0 216,196 Z
+            M216,206 A30,30 0 1 0 216,266 A30,30 0 1 0 216,206 Z
+            M304,167 A9,9 0 1 0 304,185 A9,9 0 1 0 304,167 Z" />
+    </group>
+</vector>

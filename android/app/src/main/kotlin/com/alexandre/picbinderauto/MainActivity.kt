@@ -111,7 +111,7 @@ class MainActivity : Activity() {
             Config.ligar(this, false)
         } else {
             val alvo = paginas.text.toString().toIntOrNull()?.coerceIn(1, 100) ?: 30
-            val seg = intervalo.text.toString().toIntOrNull()?.coerceIn(0, 120) ?: 3
+            val seg = intervalo.text.toString().toIntOrNull()?.coerceIn(0, 120) ?: 8
             Config.salvar(this, alvo, seg, avancar.isChecked)
             if (!servicoAtivo()) {
                 Toast.makeText(this, R.string.primeiro_servico, Toast.LENGTH_LONG).show()

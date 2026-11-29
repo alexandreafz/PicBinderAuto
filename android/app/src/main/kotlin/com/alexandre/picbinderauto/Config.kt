@@ -10,7 +10,7 @@ object Config {
     fun alvo(ctx: Context) = p(ctx).getInt("alvo", 30)
 
     /** Segundos de espera antes de pedir cada nova página (tempo para trocar a folha). */
-    fun intervalo(ctx: Context) = p(ctx).getInt("intervalo", 3)
+    fun intervalo(ctx: Context) = p(ctx).getInt("intervalo", 8)
 
     /** Tocar em "Avançar" ao chegar ao alvo (salva o PDF). */
     fun avancar(ctx: Context) = p(ctx).getBoolean("avancar", false)

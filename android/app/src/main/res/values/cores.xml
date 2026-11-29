@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ícone: fundo claro e desenho cinza, como os ícones simples do Android. -->
+    <color name="icone_fundo">#F1F3F4</color>
+    <color name="icone_desenho">#5F6368</color>
+</resources>
