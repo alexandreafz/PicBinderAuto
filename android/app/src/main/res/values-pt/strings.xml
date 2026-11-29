@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="descricao_servico">Toca sozinho em “Adicionar página” no scanner de documentos do Google (usado pelo PicBinder), até o número de páginas escolhido. Só age na tela do scanner e só quando você inicia no app Digitalizar Auto.</string>
+
+    <string name="intro">Toca sozinho em “Adicionar página” no scanner de documentos. Deixe o celular parado num suporte, com a “Captura automática” do scanner, e troque a folha durante o intervalo.</string>
+    <string name="paginas_rotulo">Páginas no total (o PicBinder permite até 30, ou 100 em Ajustes → PDF)</string>
+    <string name="intervalo_rotulo">Segundos de espera antes de cada nova página</string>
+    <string name="avancar_rotulo">Tocar em “Avançar” no fim (salva o PDF)</string>
+    <string name="ligar_servico">1. Ligar o serviço de acessibilidade</string>
+    <string name="ligar_servico_dica">Procure “Digitalizar Auto” em Apps instalados e ligue.</string>
+    <string name="iniciar">2. Iniciar</string>
+    <string name="parar">Parar</string>
+    <string name="instrucoes">Depois de tocar em “Iniciar”, abra o scanner (no PicBinder, um botão no modo Scanner). O Digitalizar Auto para sozinho no número de páginas, quando o scanner não deixa mais adicionar, ou quando você toca em “Parar” aqui.</string>
+    <string name="primeiro_servico">Primeiro ligue o serviço de acessibilidade (passo 1).</string>
+    <string name="ligado_toast">Ligado: agora abra o scanner.</string>
+    <string name="servico_ligado">Serviço de acessibilidade: ligado ✔</string>
+    <string name="servico_desligado">Serviço de acessibilidade: desligado (faça o passo 1)</string>
+    <string name="automacao_ligada">Automação: LIGADA — alvo %1$d páginas, %2$d s entre páginas</string>
+    <string name="automacao_parada">Automação: parada</string>
+
+    <string name="fim_alvo">Chegou a %1$d páginas.</string>
+    <string name="fim_limite">O scanner não deixa adicionar mais páginas (limite em %1$d).</string>
+
+    <string name="ajustes">Ajustes</string>
+    <string name="secao_sobre">Sobre</string>
+    <string name="sobre_titulo">Sobre o Digitalizar Auto</string>
+    <string name="sobre_desc">O que faz e o que o serviço de acessibilidade lê</string>
+    <string name="licenca_titulo">Licença</string>
+    <string name="licenca_desc">MIT — gratuito e de código aberto</string>
+    <string name="github_titulo">Código-fonte (GitHub)</string>
+    <string name="cafe_titulo">Apoie com um café ☕</string>
+    <string name="autor_titulo">Fale com o autor</string>
+    <string name="versao_titulo">Versão</string>
+    <string name="sem_email">Nenhum app de e-mail encontrado.</string>
+    <string name="sobre_texto">Toca sozinho em “Adicionar página” no scanner de documentos do Google (o mesmo que o PicBinder e outros apps usam), para digitalizar várias páginas sem tocar na tela.\n\nAcessibilidade: o serviço só recebe eventos do Google Play services (o scanner), só age com a automação ligada e não coleta, guarda nem envia nada. O app não tem acesso à internet.\n\nAutor: %1$s.\n\nNão é afiliado nem endossado pelo Google. Android e Google Play são marcas do Google LLC.</string>
+</resources>
