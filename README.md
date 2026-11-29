@@ -24,7 +24,15 @@ chegar ao número de páginas escolhido. Você só vira as páginas.
 | [`android/`](android/) | App Android **PicBinder Auto** (serviço de acessibilidade) | Quem quer tudo no celular |
 | [`script/`](script/) | Script Python **picbinder_auto.py**, pelo `adb` | Quem prefere controlar pelo computador |
 
-O APK pronto fica em **Releases**. Instruções detalhadas estão no README de cada pasta.
+### 📥 Baixar o app (sem compilar)
+
+1. No celular, abra a [**última versão**][release] e baixe o arquivo `.apk` em *Assets*.
+2. Abra o arquivo e, se o Android pedir, permita **instalar apps desconhecidos**.
+3. Se o Play Protect avisar, toque em **Mais detalhes → Instalar mesmo assim** (o app não vem
+   da Play Store).
+4. Abra o **PicBinder Auto** e siga os passos na tela.
+
+Requer Android 8.0 ou mais novo. Instruções detalhadas estão no README de cada pasta.
 
 > **Memória:** o scanner do Google guarda todas as páginas na memória RAM até o fim. Com
 > muitas páginas em celulares com pouca RAM, o Android pode fechar o scanner e as páginas
@@ -79,7 +87,16 @@ the pages.
 | [`android/`](android/) | Android app **PicBinder Auto** (accessibility service) | Everything on the phone |
 | [`script/`](script/) | Python script **picbinder_auto.py**, over `adb` | Control from a computer |
 
-The ready-to-install APK is in **Releases**. Detailed instructions are in each folder’s README.
+### 📥 Download the app (no building needed)
+
+1. On your phone, open the [**latest release**][release] and download the `.apk` file under
+   *Assets*.
+2. Open the file and, if Android asks, allow it to **install unknown apps**.
+3. If Play Protect warns you, tap **More details → Install anyway** (the app doesn’t come from
+   the Play Store).
+4. Open **PicBinder Auto** and follow the on-screen steps.
+
+Requires Android 8.0 or newer. Detailed instructions are in each folder’s README.
 
 > **Memory:** Google’s scanner keeps every page in RAM until the end. With many pages on
 > phones with little RAM, Android may close the scanner and the pages are lost. Scan long
@@ -114,3 +131,4 @@ are trademarks of Google LLC.
 
 <!-- TODO: substitua pelo link real da Play Store / replace with the real Play Store link -->
 [playstore]: https://play.google.com/store/apps/details?id=LINK_DO_PICBINDER_AQUI
+[release]: https://github.com/alexandreafz/PicBinderAuto/releases/latest
