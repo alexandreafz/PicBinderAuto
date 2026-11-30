@@ -91,7 +91,7 @@ Requires the Android SDK (compileSdk 36) and JDK 17. Runs on Android 8.0 or newe
 
 <a href="https://buymeacoffee.com/alexandreafz"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="60" width="217"></a>
 
-**Autor / Author:** Alexandre Ferreira — [github.com/alexandreafz](https://github.com/alexandreafz) ·
+**Autor / Author:** Alexandre Ferreira — [github.com/alexandreafz/alexandreafz](https://github.com/alexandreafz/alexandreafz) ·
 <picbinder.app@gmail.com>
 
 **Licença / License:** [MIT](LICENSE). Não é afiliado ao Google. / Not affiliated with Google.
