@@ -145,6 +145,29 @@ If PicBinder Auto helped you, consider buying me a coffee:
 **License:** [MIT](LICENSE). Not affiliated with or endorsed by Google. Android and Google Play
 are trademarks of Google LLC.
 
-<!-- TODO: substitua pelo link real da Play Store / replace with the real Play Store link -->
-[playstore]: https://play.google.com/store/apps/details?id=LINK_DO_PICBINDER_AQUI
+---
+
+## 📷 PicBinder
+
+<p align="center"><img src="docs/picbinder-inicio.png" alt="Tela inicial do PicBinder: visor da câmera e botões coloridos Car, Books, Notes, Home, Cats e Studio / PicBinder home screen: camera viewfinder and colored buttons" width="300"></p>
+
+🇧🇷 **O que é o PicBinder?** É uma câmera para Android organizada em botões. Cada botão é uma
+pasta (Carro, Casa, Livros, Notas…): toque no botão e a foto é tirada e salva direto naquela
+pasta, sem precisar procurar na galeria depois. Também escreve texto na foto, guarda anotações
+num `.txt` ao lado da imagem, grava a localização, faz OCR, busca pelo texto, digitaliza
+documentos de várias páginas em PDF pesquisável e faz backup no seu Google Drive. As fotos
+ficam em pastas comuns do celular. Sem conta, sem anúncios e sem rastreamento.
+
+🇺🇸 **What is PicBinder?** It’s an Android camera organized into buttons. Each button is a
+folder (Car, Home, Books, Notes…): tap the button and the photo is taken and saved straight
+into that folder, no digging through the gallery later. It can also write text on the photo,
+keep notes in a `.txt` next to the image, save the location, run OCR, search by text, scan
+multi-page documents into a searchable PDF and back up to your Google Drive. Photos stay in
+regular folders on your phone. No account, no ads, no tracking.
+
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.alexandre.picbinder"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Disponível no Google Play / Get it on Google Play" height="80"></a></p>
+
+<!-- TODO: o PicBinder ainda não está na Play Store; o link abaixo é o endereço previsto
+     (com.alexandre.picbinder) / PicBinder isn't on the Play Store yet; this is the expected URL -->
+[playstore]: https://play.google.com/store/apps/details?id=com.alexandre.picbinder
 [release]: https://github.com/alexandreafz/PicBinderAuto/releases/latest
