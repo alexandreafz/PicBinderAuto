@@ -12,8 +12,8 @@
 
 [PicBinder][playstore] (and other apps) uses Google’s document scanner (ML Kit Document
 Scanner). After each photo you have to tap **“Add page”** to keep going. PicBinder Auto taps
-it for you whenever the review screen appears, up to the page count you chose. You just turn
-the pages.
+it for you whenever the review screen appears, up to the page count you chose. You just change
+the sheets.
 
 > 📲 **Get PicBinder on Google Play:** [PicBinder][playstore]
 
@@ -51,7 +51,7 @@ Requires Android 8.0 or newer. Detailed instructions are in each folder’s READ
 
 You don’t need a special stand. In the photo below, the phone rests on the edge of a shelf,
 camera facing down and sticking out a little, and the document sits on a stack of books right
-underneath. With PicBinder Auto running, you just turn the page after each shot.
+underneath. With PicBinder Auto running, you just change the sheet after each shot.
 
 <p align="center"><img src="docs/suporte-improvisado.jpg" alt="Phone resting on the edge of a shelf, camera facing down, photographing a document on a stack of books" width="420"></p>
 
@@ -85,7 +85,7 @@ O **PicBinder Auto** digitaliza **várias páginas seguidas, sem tocar na tela**
 O [PicBinder][playstore] (e outros apps) usa o scanner de documentos do Google (ML Kit
 Document Scanner). Nele, depois de cada foto, é preciso tocar em **“Adicionar página”** para
 continuar. O PicBinder Auto faz esse toque por você sempre que a tela de revisão aparece, até
-chegar ao número de páginas escolhido. Você só vira as páginas.
+chegar ao número de páginas escolhido. Você só troca as folhas.
 
 > 📲 **Baixe o PicBinder na Play Store:** [PicBinder][playstore]
 
@@ -122,7 +122,7 @@ Requer Android 8.0 ou mais novo. Instruções detalhadas estão no README de cad
 
 Não precisa de suporte especial. Na foto abaixo, o celular fica na beirada de uma prateleira,
 com a câmera para baixo e um pedaço para fora, e o documento fica numa pilha de livros logo
-abaixo. Com o PicBinder Auto rodando, é só virar a página a cada foto.
+abaixo. Com o PicBinder Auto rodando, é só trocar a folha a cada foto.
 
 <p align="center"><img src="docs/suporte-improvisado.jpg" alt="Celular apoiado na beirada de uma prateleira, câmera para baixo, fotografando um documento sobre uma pilha de livros" width="420"></p>
 
