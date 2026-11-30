@@ -26,6 +26,14 @@ chegar ao número de páginas escolhido. Você só vira as páginas.
 
 ### 📥 Baixar o app (sem compilar)
 
+> [!WARNING]
+> **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
+> o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
+> O PicBinder Auto só a usa na tela do scanner do Google, não acessa a internet e não coleta
+> nada (o código está todo aqui para conferir). **Só instale se você entende o que está
+> autorizando e confia na origem do APK** — baixe apenas da página de Releases deste
+> repositório. Na dúvida, não instale.
+
 1. No celular, abra a [**última versão**][release] e baixe o arquivo `.apk` em *Assets*.
 2. Abra o arquivo e, se o Android pedir, permita **instalar apps desconhecidos**.
 3. Se o Play Protect avisar, toque em **Mais detalhes → Instalar mesmo assim** (o app não vem
@@ -88,6 +96,14 @@ the pages.
 | [`script/`](script/) | Python script **picbinder_auto.py**, over `adb` | Control from a computer |
 
 ### 📥 Download the app (no building needed)
+
+> [!WARNING]
+> **The app uses Android’s accessibility service.** This permission is powerful: it lets an app
+> see what’s on screen and tap on your behalf, which is why malicious apps abuse it too.
+> PicBinder Auto only uses it on Google’s scanner screen, has no internet access and collects
+> nothing (all the code is here for you to check). **Only install it if you understand what
+> you are granting and trust where the APK came from** — download it only from this
+> repository’s Releases page. If in doubt, don’t install it.
 
 1. On your phone, open the [**latest release**][release] and download the `.apk` file under
    *Assets*.

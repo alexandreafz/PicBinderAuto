@@ -10,6 +10,14 @@ App Android que toca sozinho em **“Adicionar página”** no scanner de docume
 (ML Kit Document Scanner, usado pelo PicBinder e por outros apps), para digitalizar várias
 páginas seguidas sem tocar na tela. A interface segue o idioma do celular (português ou inglês).
 
+> [!WARNING]
+> **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
+> o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
+> O PicBinder Auto só a usa na tela do scanner do Google, não acessa a internet e não coleta
+> nada (o código está todo aqui para conferir). **Só instale se você entende o que está
+> autorizando e confia na origem do APK** — baixe apenas da página de Releases deste
+> repositório. Na dúvida, não instale.
+
 ### Como usar
 1. Instale o APK da [última versão](https://github.com/alexandreafz/PicBinderAuto/releases/latest) e abra o **PicBinder Auto**.
 2. Toque em **“1. Ligar o serviço de acessibilidade”** e ligue *PicBinder Auto* em
@@ -42,6 +50,14 @@ Requer o Android SDK (compileSdk 36) e o JDK 17. Funciona no Android 8.0 ou mais
 Android app that automatically taps **“Add page”** in Google’s document scanner (ML Kit
 Document Scanner, used by PicBinder and other apps), to scan many pages in a row without
 touching the screen. The interface follows the phone’s language (English or Portuguese).
+
+> [!WARNING]
+> **The app uses Android’s accessibility service.** This permission is powerful: it lets an app
+> see what’s on screen and tap on your behalf, which is why malicious apps abuse it too.
+> PicBinder Auto only uses it on Google’s scanner screen, has no internet access and collects
+> nothing (all the code is here for you to check). **Only install it if you understand what
+> you are granting and trust where the APK came from** — download it only from this
+> repository’s Releases page. If in doubt, don’t install it.
 
 ### How to use
 1. Install the APK from the [latest release](https://github.com/alexandreafz/PicBinderAuto/releases/latest) and open **PicBinder Auto**.
