@@ -11,8 +11,6 @@ App Android que toca sozinho em **“Adicionar página”** no scanner de docume
 páginas seguidas sem tocar na tela. A interface segue o idioma do celular (português ou inglês).
 
 > [!WARNING]
-> **(Atenção)**
->
 > **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
 > o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
 > O PicBinder Auto só a usa na tela do scanner do Google, não acessa a internet e não coleta

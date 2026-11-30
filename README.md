@@ -27,8 +27,6 @@ chegar ao número de páginas escolhido. Você só vira as páginas.
 ### 📥 Baixar o app (sem compilar)
 
 > [!WARNING]
-> **(Atenção)**
->
 > **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
 > o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
 > O PicBinder Auto só a usa na tela do scanner do Google, não acessa a internet e não coleta
