@@ -10,7 +10,8 @@ App Android que toca sozinho em **“Adicionar página”** no scanner de docume
 (ML Kit Document Scanner, usado pelo PicBinder e por outros apps), para digitalizar várias
 páginas seguidas sem tocar na tela. A interface segue o idioma do celular (português ou inglês).
 
-> ⚠️ **Atenção**
+> [!WARNING]
+> **(Atenção)**
 >
 > **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
 > o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.

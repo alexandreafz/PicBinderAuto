@@ -26,7 +26,8 @@ chegar ao número de páginas escolhido. Você só vira as páginas.
 
 ### 📥 Baixar o app (sem compilar)
 
-> ⚠️ **Atenção**
+> [!WARNING]
+> **(Atenção)**
 >
 > **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
 > o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
