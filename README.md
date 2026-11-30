@@ -1,77 +1,6 @@
 # PicBinder Auto
 
-🇧🇷 [Português](#português) · 🇺🇸 [English](#english)
-
----
-
-## Português
-
-### O que é
-
-O **PicBinder Auto** digitaliza **várias páginas seguidas, sem tocar na tela**.
-
-O [PicBinder][playstore] (e outros apps) usa o scanner de documentos do Google (ML Kit
-Document Scanner). Nele, depois de cada foto, é preciso tocar em **“Adicionar página”** para
-continuar. O PicBinder Auto faz esse toque por você sempre que a tela de revisão aparece, até
-chegar ao número de páginas escolhido. Você só vira as páginas.
-
-> 📲 **Baixe o PicBinder na Play Store:** [PicBinder][playstore]
-
-### Duas formas de usar
-
-| Pasta | O que é | Para quem |
-|---|---|---|
-| [`android/`](android/) | App Android **PicBinder Auto** (serviço de acessibilidade) | Quem quer tudo no celular |
-| [`script/`](script/) | Script Python **picbinder_auto.py**, pelo `adb` | Quem prefere controlar pelo computador |
-
-### 📥 Baixar o app (sem compilar)
-
-> [!WARNING]
-> **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
-> o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
-> O PicBinder Auto só a usa na tela do scanner do Google, não acessa a internet e não coleta
-> nada (o código está todo aqui para conferir). **Só instale se você entende o que está
-> autorizando e confia na origem do APK** — baixe apenas da página de Releases deste
-> repositório. Na dúvida, não instale.
-
-1. No celular, abra a [**última versão**][release] e baixe o arquivo `.apk` em *Assets*.
-2. Abra o arquivo e, se o Android pedir, permita **instalar apps desconhecidos**.
-3. Se o Play Protect avisar, toque em **Mais detalhes → Instalar mesmo assim** (o app não vem
-   da Play Store).
-4. Abra o **PicBinder Auto** e siga os passos na tela.
-
-Requer Android 8.0 ou mais novo. Instruções detalhadas estão no README de cada pasta.
-
-> **Memória:** o scanner do Google guarda todas as páginas na memória RAM até o fim. Com
-> muitas páginas em celulares com pouca RAM, o Android pode fechar o scanner e as páginas
-> se perdem. Digitalize documentos longos em partes.
-
-### Suporte improvisado
-
-Não precisa de suporte especial. Na foto abaixo, o celular fica na beirada de uma prateleira,
-com a câmera para baixo e um pedaço para fora, e o documento fica numa pilha de livros logo
-abaixo. Com o PicBinder Auto rodando, é só virar a página a cada foto.
-
-<p align="center"><img src="docs/suporte-improvisado.jpg" alt="Celular apoiado na beirada de uma prateleira, câmera para baixo, fotografando um documento sobre uma pilha de livros" width="420"></p>
-
-Dicas:
-
-- Ajuste a altura da pilha para a folha inteira caber no enquadramento.
-- Use luz difusa e evite que a sombra do celular caia sobre a página.
-- Se o celular escorregar, prenda-o com um livro pesado por cima ou fita adesiva.
-- Ajuste os segundos de espera entre páginas (padrão: 8 s) ao tempo que você leva para trocar a folha.
-
-### ☕ Apoie o projeto
-
-Se o PicBinder Auto te ajudou, considere me pagar um café:
-
-<a href="https://buymeacoffee.com/alexandreafz"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Me pague um café" height="60" width="217"></a>
-
-**Autor:** Alexandre Ferreira — [github.com/alexandreafz](https://github.com/alexandreafz) ·
-<picbinder.app@gmail.com>
-
-**Licença:** [MIT](LICENSE). Não é afiliado nem endossado pelo Google. Android e Google Play
-são marcas do Google LLC.
+🇺🇸 [English](#english) · 🇧🇷 [Português](#português)
 
 ---
 
@@ -144,6 +73,77 @@ If PicBinder Auto helped you, consider buying me a coffee:
 
 **License:** [MIT](LICENSE). Not affiliated with or endorsed by Google. Android and Google Play
 are trademarks of Google LLC.
+
+---
+
+## Português
+
+### O que é
+
+O **PicBinder Auto** digitaliza **várias páginas seguidas, sem tocar na tela**.
+
+O [PicBinder][playstore] (e outros apps) usa o scanner de documentos do Google (ML Kit
+Document Scanner). Nele, depois de cada foto, é preciso tocar em **“Adicionar página”** para
+continuar. O PicBinder Auto faz esse toque por você sempre que a tela de revisão aparece, até
+chegar ao número de páginas escolhido. Você só vira as páginas.
+
+> 📲 **Baixe o PicBinder na Play Store:** [PicBinder][playstore]
+
+### Duas formas de usar
+
+| Pasta | O que é | Para quem |
+|---|---|---|
+| [`android/`](android/) | App Android **PicBinder Auto** (serviço de acessibilidade) | Quem quer tudo no celular |
+| [`script/`](script/) | Script Python **picbinder_auto.py**, pelo `adb` | Quem prefere controlar pelo computador |
+
+### 📥 Baixar o app (sem compilar)
+
+> [!WARNING]
+> **O app usa o serviço de acessibilidade do Android.** Essa permissão é poderosa: permite ver
+> o conteúdo da tela e tocar nela no seu lugar, e por isso também é usada por apps maliciosos.
+> O PicBinder Auto só a usa na tela do scanner do Google, não acessa a internet e não coleta
+> nada (o código está todo aqui para conferir). **Só instale se você entende o que está
+> autorizando e confia na origem do APK** — baixe apenas da página de Releases deste
+> repositório. Na dúvida, não instale.
+
+1. No celular, abra a [**última versão**][release] e baixe o arquivo `.apk` em *Assets*.
+2. Abra o arquivo e, se o Android pedir, permita **instalar apps desconhecidos**.
+3. Se o Play Protect avisar, toque em **Mais detalhes → Instalar mesmo assim** (o app não vem
+   da Play Store).
+4. Abra o **PicBinder Auto** e siga os passos na tela.
+
+Requer Android 8.0 ou mais novo. Instruções detalhadas estão no README de cada pasta.
+
+> **Memória:** o scanner do Google guarda todas as páginas na memória RAM até o fim. Com
+> muitas páginas em celulares com pouca RAM, o Android pode fechar o scanner e as páginas
+> se perdem. Digitalize documentos longos em partes.
+
+### Suporte improvisado
+
+Não precisa de suporte especial. Na foto abaixo, o celular fica na beirada de uma prateleira,
+com a câmera para baixo e um pedaço para fora, e o documento fica numa pilha de livros logo
+abaixo. Com o PicBinder Auto rodando, é só virar a página a cada foto.
+
+<p align="center"><img src="docs/suporte-improvisado.jpg" alt="Celular apoiado na beirada de uma prateleira, câmera para baixo, fotografando um documento sobre uma pilha de livros" width="420"></p>
+
+Dicas:
+
+- Ajuste a altura da pilha para a folha inteira caber no enquadramento.
+- Use luz difusa e evite que a sombra do celular caia sobre a página.
+- Se o celular escorregar, prenda-o com um livro pesado por cima ou fita adesiva.
+- Ajuste os segundos de espera entre páginas (padrão: 8 s) ao tempo que você leva para trocar a folha.
+
+### ☕ Apoie o projeto
+
+Se o PicBinder Auto te ajudou, considere me pagar um café:
+
+<a href="https://buymeacoffee.com/alexandreafz"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Me pague um café" height="60" width="217"></a>
+
+**Autor:** Alexandre Ferreira — [github.com/alexandreafz](https://github.com/alexandreafz) ·
+<picbinder.app@gmail.com>
+
+**Licença:** [MIT](LICENSE). Não é afiliado nem endossado pelo Google. Android e Google Play
+são marcas do Google LLC.
 
 <!-- TODO: substitua pelo link real da Play Store / replace with the real Play Store link -->
 [playstore]: https://play.google.com/store/apps/details?id=LINK_DO_PICBINDER_AQUI
