@@ -11,8 +11,8 @@ android {
         applicationId = "com.alexandre.picbinderauto"
         minSdk = 26
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.1.1"
+        versionCode = 7
+        versionName = "1.1.2"
     }
 
     buildTypes {

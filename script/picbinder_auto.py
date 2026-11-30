@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Licença / License: MIT (veja / see LICENSE). Copyright (c) 2026 Alexandre Ferreira.
-# Autor / Author: Alexandre Ferreira — https://github.com/alexandreafz
+# Autor / Author: Alexandre Ferreira — https://github.com/alexandreafz/alexandreafz
 """picbinder_auto.py — PicBinder Auto (script)
 
 PT: Com o scanner de documentos do Google aberto no celular (por exemplo, um botão no

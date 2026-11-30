@@ -28,7 +28,7 @@
     <string name="sobre_desc">What it does and what the accessibility service reads</string>
     <string name="licenca_titulo">License</string>
     <string name="licenca_desc">MIT — free and open source</string>
-    <string name="github_titulo">Source code (GitHub)</string>
+    <string name="github_titulo">Author on GitHub</string>
     <string name="cafe_titulo">Buy me a coffee ☕</string>
     <string name="autor_titulo">Contact the author</string>
     <string name="versao_titulo">Version</string>

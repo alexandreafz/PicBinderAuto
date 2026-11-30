@@ -22,7 +22,7 @@ class AjustesActivity : Activity() {
 
     private companion object {
         const val AUTOR = "Alexandre Ferreira"
-        const val GITHUB = "https://github.com/alexandreafz"
+        const val GITHUB = "https://github.com/alexandreafz/alexandreafz"
         const val CAFE = "https://buymeacoffee.com/alexandreafz"
         const val EMAIL = "picbinder.app@gmail.com"
     }
@@ -40,7 +40,7 @@ class AjustesActivity : Activity() {
         col.addView(secao(getString(R.string.secao_sobre)))
         col.addView(item(getString(R.string.sobre_titulo), getString(R.string.sobre_desc)) { sobre() })
         col.addView(item(getString(R.string.licenca_titulo), getString(R.string.licenca_desc)) { licenca() })
-        col.addView(item(getString(R.string.github_titulo), "github.com/alexandreafz") { abrir(GITHUB) })
+        col.addView(item(getString(R.string.github_titulo), "github.com/alexandreafz/alexandreafz") { abrir(GITHUB) })
         col.addView(item(getString(R.string.cafe_titulo), "buymeacoffee.com/alexandreafz") { abrir(CAFE) })
         col.addView(item(getString(R.string.autor_titulo), AUTOR) { email() })
         col.addView(item(getString(R.string.versao_titulo), versao(), null))
@@ -125,7 +125,7 @@ class AjustesActivity : Activity() {
 
 private const val LICENCA = """MIT License
 
-Copyright (c) 2026 Alexandre Ferreira (https://github.com/alexandreafz)
+Copyright (c) 2026 Alexandre Ferreira (https://github.com/alexandreafz/alexandreafz)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
