@@ -71,6 +71,9 @@ If PicBinder Auto helped you, consider buying me a coffee:
 **Author:** Alexandre Ferreira — [github.com/alexandreafz/alexandreafz](https://github.com/alexandreafz/alexandreafz) ·
 <picbinder.app@gmail.com>
 
+**See also:** [PicBinder](https://github.com/alexandreafz/picbinder), the photo app for Android ([app page](https://alexandreafz.github.io/picbinder/app/)), and
+[PicBinder Photo Roster](https://github.com/alexandreafz/PicBinder-Carometro), class photo rosters in PDF (Windows and Linux)
+
 **License:** [MIT](LICENSE). Not affiliated with or endorsed by Google. Android and Google Play
 are trademarks of Google LLC.
 
@@ -142,9 +145,11 @@ Se o PicBinder Auto te ajudou, considere me pagar um café:
 **Autor:** Alexandre Ferreira — [github.com/alexandreafz/alexandreafz](https://github.com/alexandreafz/alexandreafz) ·
 <picbinder.app@gmail.com>
 
+**Veja também:** o [PicBinder](https://github.com/alexandreafz/picbinder), o app de fotos para Android ([página do app](https://alexandreafz.github.io/picbinder/app/)),
+e o [PicBinder Carômetro](https://github.com/alexandreafz/PicBinder-Carometro), carômetros em PDF (Windows e Linux)
+
 **Licença:** [MIT](LICENSE). Não é afiliado nem endossado pelo Google. Android e Google Play
 são marcas do Google LLC.
 
-<!-- TODO: substitua pelo link real da Play Store / replace with the real Play Store link -->
-[playstore]: https://play.google.com/store/apps/details?id=LINK_DO_PICBINDER_AQUI
+[playstore]: https://play.google.com/store/apps/details?id=com.alexandre.picbinder
 [release]: https://github.com/alexandreafz/PicBinderAuto/releases/latest
