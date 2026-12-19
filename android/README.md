@@ -87,7 +87,7 @@ Requires the Android SDK (compileSdk 36) and JDK 17. Runs on Android 8.0 or newe
 
 ---
 
-### ☕ Apoie o projeto / Support the project
+### Sobre / About
 
 **Autor / Author:** Alexandre Ferreira — [github.com/alexandreafz/alexandreafz](https://github.com/alexandreafz/alexandreafz) ·
 <picbinder.app@gmail.com>
